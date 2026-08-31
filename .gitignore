@@ -1,0 +1,4 @@
+node_modules/
+lcc_data/
+storage/
+*.log

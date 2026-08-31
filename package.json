@@ -1,0 +1,14 @@
+{
+  "name": "lcc-viewer",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@mkkellogg/gaussian-splats-3d": "^0.4.7",
+    "express": "^4.19.2",
+    "three": "^0.160.0"
+  }
+}
